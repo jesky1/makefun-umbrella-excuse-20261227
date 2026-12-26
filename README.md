@@ -24,4 +24,4 @@ bun test.mjs
 ![rank](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/jesky1/makefun-umbrella-excuse-20261227/rank.svg)
 ![reward](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/jesky1/makefun-umbrella-excuse-20261227/reward.svg)
 
-Bounty: https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1
+[Bounty](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
