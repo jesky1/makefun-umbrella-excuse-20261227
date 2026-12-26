@@ -10,6 +10,6 @@ if (sentence.length > 200) {
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 await mkdir(outputDir, { recursive: true });
-await writeFile(join(outputDir, "sentence.txt"), sentence + "\n", "utf8");
-await writeFile("sentence.txt", sentence + "\n", "utf8");
+await writeFile(join(outputDir, "entry.txt"), sentence + "\n", "utf8");
+await writeFile("entry.txt", sentence + "\n", "utf8");
 console.log(sentence);
