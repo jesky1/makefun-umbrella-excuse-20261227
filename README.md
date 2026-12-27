@@ -12,7 +12,7 @@ Entry for the make.fun bounty "Your Umbrella Broke in the Rain: One Sentence, It
 bun run main.ts
 ```
 
-Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`) and to the working directory.
+Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`) only, so it runs in a read-only working directory.
 
 ## Test
 

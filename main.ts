@@ -11,5 +11,4 @@ if (excuse.length > 200) {
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 await mkdir(outputDir, { recursive: true });
 await writeFile(join(outputDir, "entry.txt"), excuse + "\n", "utf8");
-await writeFile("entry.txt", excuse + "\n", "utf8");
 console.log(excuse);
